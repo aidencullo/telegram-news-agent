@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A build log for a personal news agent on Telegram. The prototype is being tested locally and is not live yet.">
+<title>Telegram News Agent | Project notes</title>
+<style>
+:root{color-scheme:light;--ink:#251f21;--muted:#585254;--teal:#235d50;--light:#eaf5ef;--line:#eae9ea}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 system-ui,sans-serif}main{width:min(100% - 40px,760px);margin:0 auto;padding:clamp(32px,7vw,76px) 0 44px}header{padding-bottom:28px;border-bottom:1px solid var(--line)}p{margin:0 0 14px}p:last-child{margin-bottom:0}.label,.badge{font-size:.78rem;letter-spacing:.085em;font-weight:700;text-transform:uppercase}.label{color:var(--teal);margin-bottom:8px}.badge{display:inline-block;color:var(--teal);background:var(--light);border-radius:5px;padding:5px 9px;margin:7px 0 0}h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.03em;line-height:1.08;margin:0 0 17px}h1{font-size:clamp(39px,8vw,66px)}h2{font-size:clamp(27px,5vw,35px)}.lede{font-size:clamp(17px,3vw,20px);color:var(--muted);max-width:36em}.date{color:var(--muted);font-size:.9rem;margin-top:14px}section{padding:25px 0;border-bottom:1px solid var(--line)}.list{list-style:none;padding:0;margin:0}.list li{padding:9px 0;display:grid;gap:3px;grid-template-columns:1fr}.list li+li{border-top:1px solid var(--line)}.list strong{font-weight:650}.list span{color:var(--muted)}@media(min-width:620px){.list li{grid-template-columns:160px 1fr;gap:20px}}footer{font-size:.9rem;color:var(--muted);padding-top:19px}
+</style>
+</head>
+<body><main>
+<header>
+<p class="label">Project notes</p>
+<h1>Telegram News Agent</h1>
+<p class="lede">I'm building a personal news agent I can message on Telegram. Think of it as my own small take on OpenClaw, starting with one action I can review before it runs.</p>
+<p><span class="badge">Local prototype · Not live</span></p>
+<p class="date">Last updated December 14, 2026</p>
+</header>
+<section aria-labelledby="progress">
+<h2 id="progress">What works so far</h2>
+<ul class="list">
+<li><strong>Text to draft</strong><span>I can send text in a local chat demo and see the exact title and body of a draft blog post.</span></li>
+<li><strong>Review and approve</strong><span>After I approve that version, the demo saves a local test post. It doesn't publish to a real blog.</span></li>
+<li><strong>Telegram tests</strong><span>Simulated Telegram messages test that only the owner can approve a draft and that a repeat delivery doesn't save it twice.</span></li>
+</ul>
+</section>
+<section aria-labelledby="next">
+<h2 id="next">What's next</h2>
+<p>The Telegram bot account exists, but it isn't connected to a running service and can't reply yet. The next step is getting an owner-only chat working without publishing anything.</p>
+<p>News features haven't been built yet. This page is a place to track the project as it develops.</p>
+</section>
+<footer>Project by Aiden Cullo</footer>
+</main></body></html>
